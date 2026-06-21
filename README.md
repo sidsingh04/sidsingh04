@@ -1,6 +1,5 @@
 # Siddharth Singh
 
- ## Hi there 👋
 Backend engineer focused on distributed systems and high-throughput infrastructure. I build things that run at scale — matching engines, real-time support platforms, event-driven pipelines. Currently finishing BTech CS at IIIT Sonepat (2026) and actively looking for backend/SWE roles.
  
 ---
